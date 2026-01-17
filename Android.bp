@@ -62,6 +62,7 @@ cc_library_static {
     ],
 
     c_std: "c11",
+    cflags: ["-Wno-unused-parameter"],
 
     srcs: [
         "cta.c",
